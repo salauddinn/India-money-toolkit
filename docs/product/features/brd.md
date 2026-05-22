@@ -234,3 +234,41 @@ Download the month-by-month calculation break-down as a beautifully styled nativ
 ### Existing behavior check
 - Currently, the results are just top-level summary metrics. Advanced calculators now return `schedule: LoanScheduleRow[]`, which is ready for Excel export.
 
+## Story: STORY-017 — Sponsor Link & Name Signature — 2026-05-23
+
+### User job-to-be-done
+Show support for the application creator by easily accessing their sponsorship page (Buy Me a Coffee) via a clean link or button in the page footer.
+
+### Business outcome
+- Provide an option for users who get value from the toolkit to support the developer.
+- Build developer attribution/brand directly into the product.
+
+### User personas affected
+- Salaried Sam
+- Starter Sneha
+
+### Acceptance criteria
+- Given a user is on the Home page, any Calculator page, or the About page
+- When they scroll to the footer
+- Then they see the developer signature "Built with ❤️ by salauddinn" followed by a link/button to "Sponsor" or "Buy Me a Coffee"
+- Given a user clicks the "Sponsor" link
+- When they click it
+- Then it opens a new tab navigating to `https://buymeacoffee.com/salauddin.n`
+
+### Definition of done (story level)
+- [ ] Sponsor link added to footers of Home page, Calculator pages, and About page
+- [ ] Link target is set to `https://buymeacoffee.com/salauddin.n` and opens in a new tab (`target="_blank" rel="noopener noreferrer"`)
+- [ ] Footer design is polished, aligned, and fits the existing visual language and colors of the application
+- [ ] No regression in existing tests
+
+### Dependencies
+- None
+
+### Scope risks
+- Adding complex payment forms or widgets directly in the app is out of scope. A simple link to Buy Me a Coffee is sufficient.
+
+### Existing behavior check
+- Footers are located in `src/pages/home.tsx` and `src/pages/calculator.tsx`.
+- The About page does not have a dedicated footer but has a text link paragraph at the bottom of the section.
+
+
