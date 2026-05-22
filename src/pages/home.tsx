@@ -227,6 +227,9 @@ export default function HomePage() {
           Results are estimates for planning purposes only.
           Always verify with your lender or bank.
         </p>
+        <p style={{ marginTop: "4px", marginBottom: "8px" }}>
+          Built with ❤️ by <a href="https://github.com/salauddinn" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "underline" }}>salauddinn</a>
+        </p>
         <p>
           <Link href="/about">About</Link>
           {" · "}

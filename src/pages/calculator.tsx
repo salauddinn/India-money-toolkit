@@ -242,9 +242,15 @@ export default function CalculatorPage() {
 
       <footer style={{
         borderTop: "1px solid var(--border)", paddingTop: "16px",
-        fontSize: "0.83rem", color: "var(--text-faint)"
+        fontSize: "0.83rem", color: "var(--text-faint)",
+        display: "flex", flexDirection: "column", gap: "6px"
       }}>
-        Results are estimates for planning purposes only. Always verify with your lender or bank.
+        <p style={{ margin: 0 }}>
+          Results are estimates for planning purposes only. Always verify with your lender or bank.
+        </p>
+        <p style={{ margin: 0 }}>
+          Built with ❤️ by <a href="https://github.com/salauddinn" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "underline", color: "inherit" }}>salauddinn</a>
+        </p>
       </footer>
     </main>
   );

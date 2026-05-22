@@ -18,11 +18,12 @@ India-first consumer finance calculator web app for personal loans, home loans, 
 
 ## Stack
 
-- Next.js 16.2.3
 - React 19
+- Vite 7
+- Tailwind CSS v4
+- Wouter for routing
 - TypeScript 5
 - Vitest for unit and integration tests
-- Playwright for smoke e2e coverage
 
 ## Getting started
 
@@ -32,31 +33,29 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+Open the local URL printed by Vite (typically `http://localhost:5173`).
 
 ## Scripts
 
 ```bash
 npm test
-npm run test:e2e
 npm run build
 ```
 
 ## Deployment
 
-V1 is designed for Vercel deployment. A production release should pass:
+V1 is designed for GitHub Pages deployment. A production release should pass:
 
 - `npm test`
-- `npm run test:e2e`
 - `npm run build`
 - `npm audit --audit-level=high`
 
-GitHub Actions CI now runs the same checks from [`.github/workflows/ci.yml`](/Users/salauddin/Projects/learning/Personal%20Projects/finace-calculator/.github/workflows/ci.yml) on pushes to `main` and on pull requests.
+GitHub Actions CI runs these checks on pushes to `main` and on pull requests via [`.github/workflows/ci.yml`](./.github/workflows/ci.yml). Continuous Deployment to GitHub Pages is handled via [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml).
 
 ## Project docs
 
-- Product requirements: [docs/product/features/brd.md](/Users/salauddin/Projects/learning/Personal%20Projects/finace-calculator/docs/product/features/brd.md)
-- Design system: [docs/product/design-system.md](/Users/salauddin/Projects/learning/Personal%20Projects/finace-calculator/docs/product/design-system.md)
-- Architecture: [docs/architecture/tech-architecture.md](/Users/salauddin/Projects/learning/Personal%20Projects/finace-calculator/docs/architecture/tech-architecture.md)
-- Existing System state: [docs/architecture/existing-system.md](/Users/salauddin/Projects/learning/Personal%20Projects/finace-calculator/docs/architecture/existing-system.md)
-- Implementation plan: [docs/sdlc/epics/implementation-plan.md](/Users/salauddin/Projects/learning/Personal%20Projects/finace-calculator/docs/sdlc/epics/implementation-plan.md)
+- Product requirements: [docs/product/features/brd.md](./docs/product/features/brd.md)
+- Design system: [docs/product/design-system.md](./docs/product/design-system.md)
+- Architecture: [docs/architecture/tech-architecture.md](./docs/architecture/tech-architecture.md)
+- Existing System state: [docs/architecture/existing-system.md](./docs/architecture/existing-system.md)
+- Implementation plan: [docs/sdlc/epics/implementation-plan.md](./docs/sdlc/epics/implementation-plan.md)
