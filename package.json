@@ -3,6 +3,22 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "description": "India-first consumer finance calculator web app.",
+  "author": "Salauddin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/salauddinn/finance-calculator.git"
+  },
+  "keywords": [
+    "finance",
+    "calculator",
+    "react",
+    "india",
+    "loan",
+    "emi"
+  ],
+  "funding": "https://buymeacoffee.com/salauddin.n",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

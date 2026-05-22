@@ -24,19 +24,15 @@ To set up the project locally for development, follow these steps:
    ```bash
    npm run dev
    ```
-   Open `http://localhost:3000` to view it in the browser.
+   Open `http://localhost:5173` to view it in the browser.
 
 ## Testing
 
-We use Vitest for unit tests and Playwright for end-to-end testing.
+We use Vitest for unit tests.
 
 - Run unit tests before submitting a PR:
   ```bash
   npm test
-  ```
-- Run end-to-end tests:
-  ```bash
-  npm run test:e2e
   ```
 - Build the project to ensure no type or compilation errors:
   ```bash
