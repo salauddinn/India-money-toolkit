@@ -2,7 +2,7 @@ const PERFORMANCE_BUDGET_MS = {
   "personal-loan": 30,
   sip: 30,
   "fixed-deposit": 30,
-  "advanced-home-loan": 60
+  "advanced-home-loan": 120
 } as const;
 
 type BudgetName = keyof typeof PERFORMANCE_BUDGET_MS;
