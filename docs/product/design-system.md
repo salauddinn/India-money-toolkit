@@ -196,3 +196,15 @@ None.
 ### Accessibility additions
 - The `ModeToggle` must correctly manage `aria-pressed` or behave as standard radio inputs so screen readers understand the active mode.
 - The `AdvancedOptionsAccordion` must handle focus correctly when expanded and use `aria-expanded` and `aria-controls`.
+
+## Story delta — STORY-017: Sponsor Link & Name Signature — 2026-05-23
+
+### New components introduced
+None. The existing footers in `src/pages/home.tsx`, `src/pages/calculator.tsx`, and the About section in `src/pages/about.tsx` are updated.
+
+### New design tokens
+None. Reuses existing typography, borders, and theme colors.
+
+### Accessibility additions
+- Sponsor links must use the `target="_blank" rel="noopener noreferrer"` attribute and have clear text indicating it opens in a new tab (e.g. `aria-label="Sponsor salauddinn, opens in new tab"`).
+

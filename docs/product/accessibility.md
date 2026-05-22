@@ -73,3 +73,9 @@ WCAG 2.2 AA minimum across light and dark themes.
 
 - When toggling between Simple and Advanced modes, focus should remain logical and screen readers should be notified of the contextual change if needed.
 - Complex amortization tables shown in advanced mode must be navigable with standard table semantics (th and scope).
+
+## Story delta — STORY-017: Sponsor Link & Name Signature — 2026-05-23
+
+- The Sponsor/Buy Me a Coffee links must have descriptive accessible labels (e.g. `aria-label="Sponsor salauddinn (opens in a new tab)"`) to make the external navigation clear to screen reader users.
+- The sponsor links in footers must be keyboard focusable, tab-reachable, and visual focus states must use standard focus tokens.
+
