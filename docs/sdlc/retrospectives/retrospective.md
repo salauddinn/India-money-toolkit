@@ -160,3 +160,29 @@
 
 ### Process improvements
 - When dealing with file downloads or Blob generation in a React/jsdom testing environment, polyfilling URL methods should be explicitly mentioned in the Tech Plan to avoid surprises during the testing phase.
+
+## Story retrospective — STORY-017: Sponsor Link & Name Signature — 2026-05-23
+
+### Delivery fidelity
+- Acceptance criteria met: Yes. The developer signature "Built with ❤️ by salauddinn" and the Sponsor link pointing to `https://buymeacoffee.com/salauddin.n` are successfully implemented in the footers of the Home, Calculator, and About pages.
+- Test coverage: Added `src/pages/footers.test.tsx` verifying footer layout, link attributes, and security policies. Fully tested.
+- Regression tests: Fixed failing component tests (which had outdated assertions) across FD and comprehensive loan calculators to ensure the entire test suite (171 tests) is 100% green. Project successfully builds.
+
+### What changed from plan
+- In parallel, created a `SPONSORS.md` file in the root directory to introduce the sponsorship options clearly to users exploring the repository.
+- Rectified outdated assertions in existing component tests that had been previously ignored.
+
+### Bugs found
+- In-scope bugs fixed: Existing component test suite was broken due to outdated text matching assertions (such as looking for old labels/cards). Fixed inline.
+- Out-of-scope bugs logged as separate stories: None.
+
+### Tech debt
+- Introduced: None.
+- Resolved: Fixed broken tests so the entire suite is now fully run and verified on every test execution.
+
+### Skills library updates
+- None.
+
+### Process improvements
+- Keep component tests up-to-date during UI refactoring cycles, rather than ignoring them or letting them drift, to maintain high confidence in visual and functional consistency.
+

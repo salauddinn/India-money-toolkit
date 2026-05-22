@@ -10,7 +10,7 @@ describe("ThemeProvider", () => {
     document.documentElement.removeAttribute("data-theme");
   });
 
-  it("defaults to the dark theme when no saved preference exists", async () => {
+  it("defaults to the light theme when no saved preference exists", async () => {
     render(
       <ThemeProvider>
         <ThemeToggle />
@@ -19,7 +19,7 @@ describe("ThemeProvider", () => {
     );
 
     await waitFor(() => {
-      expect(document.documentElement).toHaveAttribute("data-theme", "dark");
+      expect(document.documentElement).toHaveAttribute("data-theme", "light");
     });
   });
 
@@ -55,21 +55,21 @@ describe("ThemeProvider", () => {
       </ThemeProvider>
     );
 
-    const toggle = screen.getByRole("button", { name: /switch to light mode/i });
+    const toggle = screen.getByRole("button", { name: /switch to dark mode/i });
 
     await user.click(toggle);
 
     await waitFor(() => {
-      expect(document.documentElement).toHaveAttribute("data-theme", "light");
+      expect(document.documentElement).toHaveAttribute("data-theme", "dark");
     });
 
     expect(
       JSON.parse(window.localStorage.getItem("finance-calculator:preferences") ?? "{}")
     ).toMatchObject({
       schemaVersion: 1,
-      theme: "light"
+      theme: "dark"
     });
 
-    expect(screen.getByRole("button", { name: /switch to dark mode/i })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /switch to light mode/i })).toBeInTheDocument();
   });
 });

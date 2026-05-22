@@ -38,6 +38,12 @@ export default function AboutPage() {
             <Link href="/disclaimer" style={{ color: "var(--accent, #4f8ef7)" }}>Read the full disclaimer</Link>
             {" · "}
             <Link href="/privacy" style={{ color: "var(--accent, #4f8ef7)" }}>Privacy policy</Link>
+            {" · "}
+            <span style={{ fontSize: "0.9rem", color: "var(--text-muted)" }}>
+              Built with ❤️ by <a href="https://github.com/salauddinn" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "underline", color: "inherit" }}>salauddinn</a>
+              {" · "}
+              <a href="https://buymeacoffee.com/salauddin.n" target="_blank" rel="noopener noreferrer" aria-label="Sponsor the project on Buy Me a Coffee" style={{ textDecoration: "underline", color: "inherit" }}>Sponsor</a>
+            </span>
           </p>
         </div>
       </section>

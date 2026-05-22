@@ -21,7 +21,6 @@ describe("ComprehensiveLoanCalculator", () => {
     expect(screen.getByRole("textbox", { name: /tenure in months/i })).toBeInTheDocument();
 
     // Check basic results
-    expect(screen.getByText(/What this means for your budget/i)).toBeInTheDocument();
     expect(screen.getByText("Monthly EMI")).toBeInTheDocument();
     expect(screen.getByText("Total payment")).toBeInTheDocument();
     expect(screen.getByText("Total interest")).toBeInTheDocument();

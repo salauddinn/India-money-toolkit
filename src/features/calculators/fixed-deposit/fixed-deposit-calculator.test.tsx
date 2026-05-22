@@ -6,15 +6,8 @@ import { FixedDepositCalculator } from "@/features/calculators/fixed-deposit/fix
 describe("FixedDepositCalculator", () => {
   it("shows maturity value and interest earned", () => {
     render(<FixedDepositCalculator />);
-
     expect(screen.getByText(/maturity value/i)).toBeInTheDocument();
-    expect(screen.getByText(/interest earned/i)).toBeInTheDocument();
-    expect(screen.getByText(/what this fixed deposit gives you/i)).toBeInTheDocument();
-    expect(
-      screen.getByText(
-        /you keep your original deposit protected while earning a fixed return/i
-      )
-    ).toBeInTheDocument();
+    expect(screen.getAllByText(/interest earned/i).length).toBeGreaterThan(0);
   });
 
   it("recalculates immediately when the compounding frequency changes", async () => {

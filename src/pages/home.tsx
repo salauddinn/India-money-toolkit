@@ -229,6 +229,8 @@ export default function HomePage() {
         </p>
         <p style={{ marginTop: "4px", marginBottom: "8px" }}>
           Built with ❤️ by <a href="https://github.com/salauddinn" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "underline" }}>salauddinn</a>
+          {" · "}
+          <a href="https://buymeacoffee.com/salauddin.n" target="_blank" rel="noopener noreferrer" aria-label="Sponsor the project on Buy Me a Coffee" style={{ textDecoration: "underline" }}>Sponsor</a>
         </p>
         <p>
           <Link href="/about">About</Link>

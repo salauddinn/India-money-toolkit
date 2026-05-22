@@ -250,6 +250,8 @@ export default function CalculatorPage() {
         </p>
         <p style={{ margin: 0 }}>
           Built with ❤️ by <a href="https://github.com/salauddinn" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "underline", color: "inherit" }}>salauddinn</a>
+          {" · "}
+          <a href="https://buymeacoffee.com/salauddin.n" target="_blank" rel="noopener noreferrer" aria-label="Sponsor the project on Buy Me a Coffee" style={{ textDecoration: "underline", color: "inherit" }}>Sponsor</a>
         </p>
       </footer>
     </main>

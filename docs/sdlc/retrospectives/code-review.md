@@ -1,30 +1,27 @@
-# Code review — STORY-016 (Excel Export) — 2026-04-11
+# Code review — STORY-017 (Sponsor Link) — 2026-05-23
 
 ## Standards compliance: PASS
-- All `any` typings in calculator mappers have been replaced with proper TypeScript interfaces (`LoanScheduleRow`, `AmortizationRow`).
-- Excel export logic refactored into `generateWorkbook` for testability.
-- Professional naming and standard code patterns followed.
+- Footer updates in `src/pages/home.tsx`, `src/pages/calculator.tsx`, and `src/pages/about.tsx` use semantic HTML and correct CSS style attributes, fitting in smoothly with the existing structure.
 
 ## Test quality: PASS
-- Unit tests in `src/lib/export/excel-export.test.ts` now verify:
-    - Header content and styling (Blue-900 theme).
-    - Number formatting (Currency, Percent, Number).
-    - Cell color-coding (Green for Principal, Red for Interest).
-    - Alternating row styles (Gray-100).
-- Regression check: Full test suite (82/82) passing.
+- Failing test file `src/pages/footers.test.tsx` was created first and verified to fail for the correct reasons.
+- The footer tests check that the sponsor links have:
+  - Correct `href` pointing to `https://buymeacoffee.com/salauddin.n`
+  - Correct developer signature pointing to `https://github.com/salauddinn`
+  - Safety attributes `target="_blank" rel="noopener noreferrer"`
+  - Accessible `aria-label="Sponsor the project on Buy Me a Coffee"`
+- Regression check: Full test suite (40 files, 171 tests) is green.
 
 ## Security audit: PASS
-- The feature is strictly client-side; no financial data leaves the browser.
-- No user-provided input is executed as code; `exceljs` handles sanitization.
-- No PII logged or exposed in exports.
+- External links to `buymeacoffee.com` and `github.com` open in a new tab with proper safety attributes (`rel="noopener noreferrer"`) to prevent reverse tabnabbing vulnerabilities.
+- No user-input or dynamically generated URLs are used.
 
 ## Operability: PASS
-- Export buttons are disabled/hidden until valid results are available.
-- Browser download trigger uses proper `Blob` and URL revocation to prevent memory leaks.
+- Simple static anchor links requiring no backend processing, database interaction, or third-party client scripts.
 
 ## Documentation: PASS
-- Export utility is self-documenting with clear interfaces.
-- Feature requirements in `brd.md` are fully met.
+- `SPONSORS.md` created in the root directory to introduce the open-source sponsorship options clearly.
+- Story task list and workspace are updated.
 
 ## Overall verdict: APPROVED
-The implementation is premium, well-tested, and type-safe. Ready for merge to main.
+The implementation is safe, clean, accessible, and well-tested. Ready for squash merge to main.

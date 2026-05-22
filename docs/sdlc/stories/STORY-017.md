@@ -1,5 +1,5 @@
 ---
-status: TO_DO
+status: DONE
 milestone: M1
 track: A
 depends_on: None
@@ -16,11 +16,11 @@ depends_on: None
 - Then it opens a new tab navigating to `https://buymeacoffee.com/salauddin.n`
 
 **Tasks:**
-- [ ] Add Sponsor/Buy Me a Coffee link next to developer signature in `src/pages/home.tsx` footer
-- [ ] Add Sponsor/Buy Me a Coffee link next to developer signature in `src/pages/calculator.tsx` footer
-- [ ] Add Developer signature and Sponsor/Buy Me a Coffee link to bottom links section in `src/pages/about.tsx`
-- [ ] Ensure all sponsor links have correct `target="_blank" rel="noopener noreferrer"` and accessible `aria-label` properties
-- [ ] Run test suite `npm test` to verify no regressions
+- [x] Add Sponsor/Buy Me a Coffee link next to developer signature in `src/pages/home.tsx` footer
+- [x] Add Sponsor/Buy Me a Coffee link next to developer signature in `src/pages/calculator.tsx` footer
+- [x] Add Developer signature and Sponsor/Buy Me a Coffee link to bottom links section in `src/pages/about.tsx`
+- [x] Ensure all sponsor links have correct `target="_blank" rel="noopener noreferrer"` and accessible `aria-label` properties
+- [x] Run test suite `npm test` to verify no regressions
 
 **Files owned:**
 - `src/pages/home.tsx`
